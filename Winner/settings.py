@@ -24,7 +24,7 @@ SECRET_KEY = config('SECRET_KEY', default='django-insecure-q)558115!%q(4$^a71hct
 
 DEBUG = config('DEBUG', default=True, cast=bool)
 
-ALLOWED_HOSTS = ['.railway.app', '127.0.0.1', 'localhost']  # ✅ Corrigé pour Railway
+ALLOWED_HOSTS = ['.railway.app', '127.0.0.1', 'localhost','delsshop.ipnetinstitute.net', 'www.delsshop.ipnetinstitute.net']  # ✅ Corrigé pour Railway
 
 
 # Application definition
